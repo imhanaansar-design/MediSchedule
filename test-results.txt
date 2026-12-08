@@ -1,0 +1,14 @@
+test_blank (test_app.Tests.test_blank) ... ok
+test_cancel_rebook (test_app.Tests.test_cancel_rebook) ... ok
+test_create_read (test_app.Tests.test_create_read) ... ok
+test_duplicate (test_app.Tests.test_duplicate) ... ok
+test_edit (test_app.Tests.test_edit) ... ok
+test_invalid_doctor (test_app.Tests.test_invalid_doctor) ... ok
+test_missing_id (test_app.Tests.test_missing_id) ... ok
+test_other_doctor (test_app.Tests.test_other_doctor) ... ok
+test_past (test_app.Tests.test_past) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.036s
+
+OK
